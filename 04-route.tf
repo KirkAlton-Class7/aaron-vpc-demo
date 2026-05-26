@@ -2,7 +2,7 @@
 # Routes traffic from public subnets to the internet gateway
 resource "aws_route_table" "public" {
   vpc_id = aws_vpc.main.id
-  
+
   tags = {
     Name = "demo-public-rt"
     Type = "Public"
@@ -13,7 +13,7 @@ resource "aws_route_table" "public" {
 # Routes traffic from private subnets to the NAT gateway
 resource "aws_route_table" "private" {
   vpc_id = aws_vpc.main.id
-  
+
   tags = {
     Name = "demo-private-rt"
     Type = "Private"

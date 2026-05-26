@@ -1,10 +1,10 @@
 # Security Group for HTTP traffic
 # This allows incoming HTTP traffic on port 80
 resource "aws_security_group" "http" {
-  name        = "demo-http-sg"
+  name        = "${local.name_prefix}-demo-http-sg"
   description = "Allow HTTP inbound traffic"
   vpc_id      = aws_vpc.main.id
-  
+
   tags = {
     Name = "demo-http-sg"
   }
